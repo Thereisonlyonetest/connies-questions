@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 740" width="460" height="740" role="img" aria-labelledby="title desc">
+  <title id="title">Example picture of a Not Delivered text message</title>
+  <desc id="desc">A made-up phone messages screen. The contact name is Sarah. A blue message bubble says Running 10 min late, see you soon! A red circle with an exclamation mark and the words Not Delivered appear under the bubble. This is not a real person’s messages.</desc>
+  <rect width="460" height="740" rx="28" fill="#efe4d2"/>
+  <rect x="24" y="16" width="412" height="50" rx="25" fill="#f6edd4" stroke="#c4923a" stroke-width="2.5"/>
+  <text x="230" y="49" text-anchor="middle" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#7c3b28">Example picture.</text>
+
+  <rect x="48" y="84" width="364" height="632" rx="50" fill="#2a241c"/>
+  <rect x="62" y="98" width="336" height="604" rx="40" fill="#f3f3f6"/>
+
+  <text x="84" y="134" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#2a241c">9:41</text>
+  <g transform="translate(298 118)" fill="#2a241c">
+    <rect x="0" y="10" width="6" height="8" rx="1"/>
+    <rect x="9" y="7" width="6" height="11" rx="1"/>
+    <rect x="18" y="4" width="6" height="14" rx="1"/>
+    <rect x="27" y="1" width="6" height="17" rx="1"/>
+    <rect x="42" y="4" width="32" height="14" rx="3" fill="none" stroke="#2a241c" stroke-width="2"/>
+    <rect x="45" y="7" width="22" height="8" rx="1.5"/>
+  </g>
+
+  <text x="84" y="186" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" fill="#2c5c4a">‹</text>
+  <text x="230" y="188" text-anchor="middle" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2a241c">Sarah</text>
+  <line x1="84" y1="208" x2="376" y2="208" stroke="#ddd2c0" stroke-width="1.5"/>
+
+  <rect x="84" y="236" width="228" height="88" rx="24" fill="#e6e6ea"/>
+  <text x="104" y="274" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#2a241c">Are you still coming</text>
+  <text x="104" y="304" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#2a241c">over?</text>
+
+  <circle cx="98" cy="414" r="18" fill="#d12b2b"/>
+  <text x="98" y="423" text-anchor="middle" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#fffdf8">!</text>
+  <rect x="126" y="360" width="250" height="116" rx="26" fill="#2f6fe0"/>
+  <text x="146" y="406" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#fffdf8">Running 10 min late,</text>
+  <text x="146" y="440" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#fffdf8">see you soon!</text>
+  <text x="376" y="508" text-anchor="end" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#d12b2b">Not Delivered</text>
+
+  <rect x="84" y="640" width="248" height="42" rx="21" fill="#ffffff" stroke="#c8c8d0" stroke-width="1.5"/>
+  <text x="104" y="668" font-family="system-ui, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#8a867e">Message</text>
+  <circle cx="360" cy="661" r="18" fill="#c8c8d0"/>
+</svg>

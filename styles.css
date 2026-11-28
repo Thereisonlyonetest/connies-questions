@@ -495,7 +495,9 @@ article header h1 {
 }
 
 .feature-visual img,
-.example-figure img {
+.feature-visual svg,
+.example-figure img,
+.example-figure svg {
   width: 100%;
   max-width: 22rem;
   height: auto;
