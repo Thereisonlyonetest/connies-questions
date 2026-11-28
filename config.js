@@ -22,8 +22,8 @@ window.CONNIE_CONFIG = {
   // routine keep only one question per email address each day.
   onePerEmailPerDay: true,
 
-  // Your affiliate link for the Meross smart garage door opener
-  // (from the Meross affiliate program or Amazon Associates).
-  // Until this is set, product buttons go to the official Meross store.
-  AFFILIATE_MEROSS_URL: "AFFILIATE_MEROSS_URL"
+  // Amazon link for the Meross HomeKit garage door opener (MSG100HK).
+  // Replace with your Amazon Associates affiliate link when you have one.
+  // If this is cleared, product buttons go to the official Meross store.
+  AFFILIATE_MEROSS_URL: "https://a.co/d/00DJXfjX"
 };

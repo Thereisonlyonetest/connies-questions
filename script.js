@@ -292,15 +292,16 @@
       var note = document.querySelector("[data-affiliate-meross-note]");
       if (isConfigured(url)) {
         link.href = url;
+        link.rel = "sponsored noopener";
         if (note) {
-          note.textContent = "We may earn a small commission if you buy through this link, at no extra cost to you.";
+          note.textContent = "Disclosure: the Amazon link above may be an affiliate link. If you buy through it, we may earn a small commission at no extra cost to you. We only recommend things we think are useful for this guide.";
         }
       } else {
         if (!link.getAttribute("href") || link.getAttribute("href") === "AFFILIATE_MEROSS_URL") {
           link.href = "https://shop.meross.com/products/smart-garage-door-opener";
         }
         if (note) {
-          note.textContent = "We may earn a small commission if you buy through an affiliate link, at no extra cost to you. Until that link is added, this button goes to the official Meross store.";
+          note.textContent = "We may earn a small commission if you buy through an affiliate link, at no extra cost to you. Until a product link is added, this button goes to the official Meross store.";
         }
       }
     });
