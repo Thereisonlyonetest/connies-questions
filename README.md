@@ -36,10 +36,14 @@ Then visit `http://localhost:8080`.
 
 ## Put it on GitHub Pages
 
-1. Create a GitHub account with a **neutral username**, such as `conniesquestions`. The username appears in the public Pages address (for example, `https://conniesquestions.github.io/connies-questions/`). Avoid a personal name.
+The public site is [https://conniesquestions.com/](https://conniesquestions.com/). It is hosted on GitHub Pages. A `CNAME` file at the repository root points Pages to that domain. The site is served from the domain root, and the page links in this folder are relative so they work there.
+
+If you are starting a similar project from these files:
+
+1. Create a GitHub account with a **neutral username**. Avoid a personal name. The username can appear in a default Pages address, so keep it generic.
 2. Create a new public repository and upload this folder (or push it with git).
 3. In the repository, open **Settings → Pages**. Under **Build and deployment**, set **Source** to **Deploy from a branch**, choose the `main` branch and the `/ (root)` folder, then save.
-4. Wait a minute, then open the Pages URL GitHub shows you.
+4. To use your own domain, add a `CNAME` file with that domain, set the same domain in the Pages settings, and point the domain’s DNS to GitHub Pages.
 
 Before your first git commit, set the author to the site name and the GitHub **noreply** address for that account, so a personal name and email do not appear in the history:
 
