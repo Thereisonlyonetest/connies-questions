@@ -294,7 +294,7 @@
         link.href = url;
         link.rel = "sponsored noopener";
         if (note) {
-          note.textContent = "Disclosure: the Amazon link above may be an affiliate link. If you buy through it, we may earn a small commission at no extra cost to you. We only recommend things we think are useful for this guide.";
+          note.textContent = "Disclosure: If you buy through this Amazon link, we may earn a small commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases. We only recommend things we think are useful for this guide.";
         }
       } else {
         if (!link.getAttribute("href") || link.getAttribute("href") === "AFFILIATE_MEROSS_URL") {

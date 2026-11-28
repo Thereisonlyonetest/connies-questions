@@ -23,7 +23,6 @@ window.CONNIE_CONFIG = {
   onePerEmailPerDay: true,
 
   // Amazon link for the Meross HomeKit garage door opener (MSG100HK).
-  // Replace with your Amazon Associates affiliate link when you have one.
-  // If this is cleared, product buttons go to the official Meross store.
-  AFFILIATE_MEROSS_URL: "https://a.co/d/00DJXfjX"
+  // Amazon Associates link (tag=conniesquesti-20). If this is cleared, product buttons go to the official Meross store.
+  AFFILIATE_MEROSS_URL: "https://www.amazon.com/dp/B09W9DHCXJ?tag=conniesquesti-20"
 };
