@@ -55,6 +55,17 @@
     });
   });
 
+  function setupAskPlaceholder() {
+    var form = document.querySelector("[data-ask-form]");
+    if (!form) return;
+    var status = form.querySelector("[data-ask-status]");
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      if (!status) return;
+      status.innerHTML = "Thanks! Questions open very soon. For now, try <a href=\"tip.html\">Today's tip</a> or the <a href=\"answers.html\">worked examples</a>.";
+    });
+  }
+
   function setupButtondown() {
     var form = document.querySelector("[data-buttondown]");
     if (!form) return;
@@ -502,6 +513,7 @@
   setupTipsArchive();
   setupButtondown();
   setupTally();
+  setupAskPlaceholder();
   setupAnswers();
   setupQuestionLimitNotes();
   setupAffiliateLinks();

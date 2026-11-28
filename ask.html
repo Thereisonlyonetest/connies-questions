@@ -46,14 +46,13 @@
         <div class="tally-wrap">
           <iframe data-tally-iframe title="Ask a question form" loading="lazy" hidden></iframe>
           <div class="form-placeholder" data-tally-placeholder>
-            <p class="kicker">Form placeholder</p>
-            <p class="form-placeholder-title">The question form is not connected yet.</p>
-            <p>When the live form is added, it will ask for your question first, then a topic. Adding a photo or screenshot will be optional. The box below shows how that will look. Nothing you type here is sent or saved.</p>
-            <form data-placeholder action="#" method="post">
+            <p class="form-placeholder-title">You can type a question here.</p>
+            <p>The live form is not connected yet, so nothing you type is sent or saved. You can still fill in the boxes below. When you press Send question, you will see a short note about what to do next.</p>
+            <form data-placeholder data-ask-form action="#" method="post">
               <label for="question-preview">Your question</label>
-              <textarea id="question-preview" name="question" disabled placeholder="Type your question in your own words."></textarea>
+              <textarea id="question-preview" name="question" placeholder="Type your question in your own words." autocomplete="off"></textarea>
               <label for="topic-preview">Topic</label>
-              <select id="topic-preview" name="topic" disabled>
+              <select id="topic-preview" name="topic">
                 <option value="">Choose a topic</option>
                 <option>Tech Help</option>
                 <option>Everyday Help</option>
@@ -64,9 +63,10 @@
                 <option>I'm not sure</option>
               </select>
               <label for="photo-preview">Add a photo or screenshot <span class="optional-tag">Optional</span></label>
-              <input id="photo-preview" name="photo" type="file" accept="image/*" disabled>
+              <input id="photo-preview" name="photo" type="file" accept="image/*">
+              <p class="form-status" data-ask-status role="status" aria-live="polite" tabindex="-1"></p>
               <div class="actions">
-                <button class="btn btn-primary" type="button" disabled>Send question (not connected yet)</button>
+                <button class="btn btn-primary" type="submit">Send question</button>
               </div>
             </form>
             <p class="placeholder-note">To connect the live form, paste your Tally form id into <code>config.js</code> where it says <code>TALLY_FORM_ID</code>. The live Tally form should include a Topic question with the same choices, including "Partner or sponsor with us".</p>

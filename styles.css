@@ -31,6 +31,7 @@
 html {
   font-size: 20px;
   scroll-behavior: smooth;
+  scroll-padding-top: 6.5rem; /* keep focused fields clear of the sticky header */
 }
 
 body {
@@ -622,14 +623,18 @@ article header h1 {
 .form-placeholder textarea,
 .form-placeholder input[type="text"],
 .form-placeholder input[type="email"],
-.form-placeholder input[type="file"] {
+.form-placeholder input[type="file"],
+.form-placeholder select {
   width: 100%;
   font: inherit;
+  font-size: 1rem; /* at least 16px, so iPhone Safari does not zoom on focus */
   border: 1.5px solid #cbbfaa;
   border-radius: 14px;
   padding: 0.7rem 0.9rem;
   background: #fff;
   color: var(--ink);
+  -webkit-user-select: text;
+  user-select: text;
 }
 
 .form-placeholder textarea {
@@ -637,9 +642,30 @@ article header h1 {
   resize: vertical;
 }
 
+.form-placeholder textarea:focus-visible,
+.form-placeholder select:focus-visible,
+.form-placeholder input:focus-visible {
+  outline: 3px solid var(--sage);
+  outline-offset: 2px;
+}
+
+.form-placeholder .form-status:not(:empty) {
+  margin: 1rem 0 0;
+  padding: 0.85rem 1rem;
+  background: var(--sage-soft);
+  border-radius: 14px;
+  color: var(--ink);
+  font-size: 1.05rem;
+}
+
+.form-placeholder .form-status:empty {
+  display: none;
+}
+
 .form-placeholder input[type="file"],
 .form-placeholder textarea:disabled,
 .form-placeholder input:disabled,
+.form-placeholder select:disabled,
 .form-placeholder button:disabled {
   cursor: not-allowed;
 }
@@ -786,12 +812,15 @@ article header h1 {
 .form-placeholder select {
   width: 100%;
   font: inherit;
+  font-size: 1rem;
   min-height: 3.1rem;
   border: 1.5px solid #cbbfaa;
   border-radius: 14px;
   padding: 0.5rem 0.9rem;
   background: #fff;
   color: var(--ink);
+  -webkit-user-select: text;
+  user-select: text;
 }
 
 /* Tips archive */
