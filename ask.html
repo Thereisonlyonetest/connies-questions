@@ -39,38 +39,26 @@
           <p>Type the thing that is confusing you. A short question is enough. You do not need special wording.</p>
           <p>If a photo or screenshot would help — for example, an error on a phone or a message that says “Not Delivered” — you can add one. That part is optional. A typed question is enough on its own. You can see how this works in our <a href="answers/imessage-not-delivered.html">worked example</a>.</p>
           <p class="limit-note" data-question-limit>Please send one question per day. We answer questions in batches, about two or three times a day. We can only answer a limited number each day. Extra questions wait for the next batch.</p>
-          <p>Answers appear on the <a href="answers.html">Answers</a> page. We do not publish names or email addresses. Please choose a topic so the question goes to the right section, such as Tech Help, Everyday Help, Smart Home, Build Your Own Bot, or Cool Ideas.</p>
+          <p>Answers appear on the <a href="answers.html">Answers</a> page. The form asks for your email so we can follow up; we do not publish names or email addresses. Please choose a topic so the question goes to the right section, such as Tech Help, Everyday Help, Smart Home, Build Your Own Bot, or Cool Ideas.</p>
           <p>Please do not include passwords, card numbers, ID documents, or other private information in your question or in a photo. If a picture would show names, phone numbers, or private messages, cover those details first. A sticky note or a finger is enough.</p>
         </div>
 
         <div class="tally-wrap">
-          <iframe data-tally-iframe title="Ask a question form" loading="lazy" hidden></iframe>
-          <div class="form-placeholder" data-tally-placeholder>
-            <p class="form-placeholder-title">You can type a question here.</p>
-            <p>The live form is not connected yet, so nothing you type is sent or saved. You can still fill in the boxes below. When you press Send question, you will see a short note about what to do next.</p>
-            <form data-placeholder data-ask-form action="#" method="post">
-              <label for="question-preview">Your question</label>
-              <textarea id="question-preview" name="question" placeholder="Type your question in your own words." autocomplete="off"></textarea>
-              <label for="topic-preview">Topic</label>
-              <select id="topic-preview" name="topic">
-                <option value="">Choose a topic</option>
-                <option>Tech Help</option>
-                <option>Everyday Help</option>
-                <option>Smart Home</option>
-                <option>Build Your Own Bot</option>
-                <option>Cool Ideas</option>
-                <option>Partner or sponsor with us</option>
-                <option>I'm not sure</option>
-              </select>
-              <label for="photo-preview">Add a photo or screenshot <span class="optional-tag">Optional</span></label>
-              <input id="photo-preview" name="photo" type="file" accept="image/*">
-              <p class="form-status" data-ask-status role="status" aria-live="polite" tabindex="-1"></p>
-              <div class="actions">
-                <button class="btn btn-primary" type="submit">Send question</button>
-              </div>
-            </form>
-            <p class="placeholder-note">To connect the live form, paste your Tally form id into <code>config.js</code> where it says <code>TALLY_FORM_ID</code>. The live Tally form should include a Topic question with the same choices, including "Partner or sponsor with us".</p>
-          </div>
+          <iframe
+            data-tally-iframe
+            data-tally-src="https://tally.so/embed/EqWMd2?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1"
+            loading="eager"
+            width="100%"
+            height="600"
+            frameborder="0"
+            marginheight="0"
+            marginwidth="0"
+            title="Ask a question form"
+          ></iframe>
+          <p class="tally-fallback">If the form does not appear, <a href="https://tally.so/r/EqWMd2">Open the question form</a>.</p>
+          <noscript>
+            <p class="tally-fallback"><a href="https://tally.so/r/EqWMd2">Open the question form</a></p>
+          </noscript>
         </div>
 
         <div class="prose">
@@ -92,6 +80,7 @@
     </div>
   </footer>
   <script src="config.js"></script>
+  <script src="https://tally.so/widgets/embed.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

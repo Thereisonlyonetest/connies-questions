@@ -595,9 +595,17 @@ article header h1 {
   display: block;
   width: 100%;
   min-height: 36rem;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
-  background: var(--card);
+  border: 0;
+  background: transparent;
+}
+
+.tally-fallback {
+  margin: 1rem 0 0;
+  font-size: 1.1rem;
+}
+
+.tally-fallback a {
+  font-weight: 700;
 }
 
 .form-placeholder {

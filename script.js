@@ -55,17 +55,6 @@
     });
   });
 
-  function setupAskPlaceholder() {
-    var form = document.querySelector("[data-ask-form]");
-    if (!form) return;
-    var status = form.querySelector("[data-ask-status]");
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      if (!status) return;
-      status.innerHTML = "Thanks! Questions open very soon. For now, try <a href=\"tip.html\">Today's tip</a> or the <a href=\"answers.html\">worked examples</a>.";
-    });
-  }
-
   function setupButtondown() {
     var form = document.querySelector("[data-buttondown]");
     if (!form) return;
@@ -95,20 +84,48 @@
     }
   }
 
+  function loadTallyEmbeds() {
+    if (typeof window.Tally !== "undefined" && window.Tally.loadEmbeds) {
+      window.Tally.loadEmbeds();
+      return;
+    }
+    document.querySelectorAll("iframe[data-tally-src]:not([src])").forEach(function (el) {
+      el.src = el.getAttribute("data-tally-src");
+    });
+  }
+
   function setupTally() {
     var frame = document.querySelector("[data-tally-iframe]");
     var placeholder = document.querySelector("[data-tally-placeholder]");
     if (!frame && !placeholder) return;
     var id = config().TALLY_FORM_ID;
+    var scriptSrc = "https://tally.so/widgets/embed.js";
 
     if (isConfigured(id) && frame) {
-      frame.src = "https://tally.so/embed/" + encodeURIComponent(id) +
-        "?alignLeft=1&hideTitle=1&dynamicHeight=1";
+      var src = "https://tally.so/embed/" + encodeURIComponent(id) +
+        "?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1";
+      frame.setAttribute("data-tally-src", src);
       frame.hidden = false;
       if (placeholder) placeholder.hidden = true;
+      if (typeof window.Tally !== "undefined") {
+        loadTallyEmbeds();
+      } else {
+        var existing = document.querySelector('script[src="' + scriptSrc + '"]');
+        if (!existing) {
+          existing = document.createElement("script");
+          existing.src = scriptSrc;
+          document.body.appendChild(existing);
+        }
+        existing.addEventListener("load", loadTallyEmbeds);
+        existing.addEventListener("error", loadTallyEmbeds);
+        // If the script tag is already present and finished loading,
+        // the load event will not fire again.
+        if (existing.readyState === "complete") loadTallyEmbeds();
+      }
     } else {
       if (frame) {
         frame.removeAttribute("src");
+        frame.removeAttribute("data-tally-src");
         frame.hidden = true;
       }
       if (placeholder) placeholder.hidden = false;
@@ -513,7 +530,6 @@
   setupTipsArchive();
   setupButtondown();
   setupTally();
-  setupAskPlaceholder();
   setupAnswers();
   setupQuestionLimitNotes();
   setupAffiliateLinks();

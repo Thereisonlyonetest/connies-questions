@@ -78,7 +78,7 @@ Keep the tone calm and practical. Do not add personal names, addresses, or other
 
 ## Connect the form, the answer list, and the newsletter
 
-Paste your values into `config.js`, in place of the placeholder words `TALLY_FORM_ID`, `SHEET_CSV_URL`, `BUTTONDOWN_USERNAME`, and `AFFILIATE_MEROSS_URL`. Until you do, the site still works: the form shows a labeled placeholder, the answer list uses the local starter examples, the newsletter box does not send any email, and product buttons go to the official store.
+The live question form is connected (`TALLY_FORM_ID` is `EqWMd2`, at https://tally.so/r/EqWMd2). Paste any other values into `config.js`, in place of the placeholder words `SHEET_CSV_URL` and `BUTTONDOWN_USERNAME`. Until you do, the site still works: the answer list uses the local starter examples, the newsletter box does not send any email, and product buttons go to the official store.
 
 ### Question limits (`dailyAnswerCap` and `onePerEmailPerDay`)
 

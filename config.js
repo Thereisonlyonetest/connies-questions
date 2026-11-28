@@ -5,7 +5,7 @@
    sample data instead. */
 window.CONNIE_CONFIG = {
   // From your Tally form share/embed link (the short id, not the full URL)
-  TALLY_FORM_ID: "TALLY_FORM_ID",
+  TALLY_FORM_ID: "EqWMd2",
 
   // Published Google Sheet CSV link (answer columns only — no email column)
   SHEET_CSV_URL: "SHEET_CSV_URL",
