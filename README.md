@@ -26,13 +26,15 @@ Then visit `http://localhost:8080`.
 - `ask.html` — question form (typed question first; topic; photo optional)
 - `answers.html` — published answers, loaded from a spreadsheet or from local samples
 - `tip.html` — AI tip of the day, including starter examples
+- `tips.html` — searchable archive of all tips, with a “most helpful” list
 - `about.html` — short story of the site
 - `disclaimer.html` — terms, limits, privacy notes, and affiliate disclosure
 - `answers/` — fuller starter answers, including a worked “Not Delivered” iPhone Messages example
 - `images/` — a made-up, clearly labeled example picture (not a real person’s messages)
 - `preview/` — earlier screenshots of the homepage and an answer page
 - `config.js` — the only file you need to edit with account details and daily answer limits
-- `tips.json` and `sample-answers.json` — starter tip and answer data
+- `tips.json` — tip archive data (the morning tip routine appends here)
+- `sample-answers.json` — starter answer data
 
 ## Put it on GitHub Pages
 
@@ -55,6 +57,24 @@ git config user.email "YOUR_GITHUB_USERNAME@users.noreply.github.com"
 GitHub lists the exact noreply address in the account email settings. Use that address. Do this in this repository only (run the commands inside the project folder, without `--global`), so other projects keep their usual author.
 
 Pages in this draft include a `noindex` tag so search engines skip them. Remove that line from each page’s `<head>` when you are ready to be found.
+
+
+## Add a daily tip (morning routine)
+
+The archive on `tips.html` is built from `tips.json`. When you add a new tip:
+
+1. Append a new object to `tips.json`. Do not remove older tips.
+2. Include these fields:
+   - `id` — a short, stable slug, such as `share-a-photo-for-help`. Use lowercase letters, numbers, and hyphens. Do not reuse an id.
+   - `date` — the tip date as `YYYY-MM-DD`.
+   - `title` — a short, plain-English heading.
+   - `text` — the tip itself, in a few short sentences.
+   - `topic` — one of: `Tech Help`, `Everyday Help`, `Smart Home`, `Build Your Own Bot`, `Cool Ideas`, or `Getting Started`.
+   - `source` (optional) — a URL for a source you used. You can also add `source_label` for a short, readable name, and `also` for extra `{ "url": "...", "label": "..." }` links.
+   - `featured` — set this to `true` for a standout, especially helpful tip. Those appear in the “Most helpful tips” list at the top of the archive. Use `false` for ordinary daily tips.
+3. Also update `tip.html` so it shows today’s tip in full, and update the tip card on `index.html` to match. The archive page will pick up the new entry from `tips.json` on its own.
+
+Keep the tone calm and practical. Do not add personal names, addresses, or other private details.
 
 ## Connect the form, the answer list, and the newsletter
 

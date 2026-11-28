@@ -791,3 +791,134 @@ article header h1 {
   background: #fff;
   color: var(--ink);
 }
+
+/* Tips archive */
+.tips-controls {
+  margin: 0 0 2rem;
+  max-width: 42rem;
+}
+
+.tips-search label,
+.tips-topics-label {
+  display: block;
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin: 0 0 0.45rem;
+}
+
+.tips-search input[type="search"] {
+  display: block;
+  width: 100%;
+  max-width: 42rem;
+  box-sizing: border-box;
+  min-height: 3.4rem;
+  border: 2px solid var(--sage-deep);
+  border-radius: 16px;
+  padding: 0.65rem 1.15rem;
+  font: inherit;
+  font-size: 1.2rem;
+  color: var(--ink);
+  background: #fff;
+}
+
+.tips-search input[type="search"]:focus-visible {
+  outline: 3px solid var(--sage);
+  outline-offset: 2px;
+}
+
+.tips-topics {
+  margin-top: 1.25rem;
+}
+
+.tips-topic-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.tips-topic-btn {
+  font: inherit;
+  font-weight: 700;
+  font-size: 1.05rem;
+  min-height: 2.9rem;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  border: 2px solid var(--sage);
+  background: #fff;
+  color: var(--sage-deep);
+  cursor: pointer;
+}
+
+.tips-topic-btn:hover,
+.tips-topic-btn:focus-visible {
+  background: var(--sage-soft);
+}
+
+.tips-topic-btn:focus-visible {
+  outline: 3px solid var(--sage);
+  outline-offset: 2px;
+}
+
+.tips-topic-btn[aria-pressed="true"] {
+  background: var(--sage);
+  color: #fffdf8;
+  border-color: var(--sage-deep);
+}
+
+.tips-status {
+  margin: 1rem 0 0;
+  font-size: 1.1rem;
+  color: var(--ink-soft);
+}
+
+.tips-list {
+  display: grid;
+  gap: 1.15rem;
+  max-width: 46rem;
+}
+
+.tip-entry {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.25rem 1.35rem 1.3rem;
+}
+
+.tip-entry[data-featured="true"] {
+  border-color: #e3d3a6;
+  background:
+    linear-gradient(180deg, var(--gold-soft), var(--card) 55%);
+}
+
+.tip-entry h2,
+.tip-entry h3 {
+  font-size: clamp(1.45rem, 3vw, 1.85rem);
+  margin: 0.2rem 0 0.7rem;
+}
+
+.tip-source {
+  margin: 0.8rem 0 0;
+  font-size: 1.05rem;
+}
+
+.tips-empty {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink);
+  max-width: 42rem;
+  margin: 1rem 0 0;
+}
+
+.tips-empty[hidden],
+.tips-controls[hidden],
+.section[hidden] {
+  display: none;
+}
+
+.tip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}

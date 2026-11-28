@@ -307,6 +307,199 @@
     });
   }
 
+
+  function tipBody(tip) {
+    return tip.text || tip.tip || "";
+  }
+
+  function tipMatches(tip, query, topic) {
+    if (topic && tip.topic !== topic) return false;
+    var q = String(query || "").trim().toLowerCase();
+    if (!q) return true;
+    var hay = (tip.title || "") + " " + tipBody(tip);
+    return hay.toLowerCase().indexOf(q) !== -1;
+  }
+
+  function tipSourceHtml(tip) {
+    var parts = [];
+    if (tip.source) {
+      parts.push(
+        '<a href="' + escapeHtml(tip.source) + '">' +
+          escapeHtml(tip.source_label || tip.source) +
+        "</a>"
+      );
+    }
+    (tip.also || []).forEach(function (item) {
+      if (!item || !item.url) return;
+      parts.push(
+        '<a href="' + escapeHtml(item.url) + '">' +
+          escapeHtml(item.label || item.url) +
+        "</a>"
+      );
+    });
+    if (!parts.length) return "";
+    return '<p class="tip-source">Source: ' + parts.join("; ") + "</p>";
+  }
+
+  function renderTipCard(tip, featuredStyle) {
+    var article = document.createElement("article");
+    article.className = "tip-entry";
+    article.id = "tip-" + (tip.id || "");
+    article.setAttribute("data-tip-id", tip.id || "");
+    if (tip.topic) article.setAttribute("data-topic", tip.topic);
+    if (tip.featured) article.setAttribute("data-featured", "true");
+    var html = "";
+    if (featuredStyle) {
+      html += '<p class="kicker">Most helpful</p>';
+    }
+    if (tip.topic) {
+      html += '<p class="topic-label">' + escapeHtml(tip.topic) + "</p>";
+    }
+    if (tip.date) {
+      html += '<p class="tip-meta">' + escapeHtml(formatDate(tip.date)) + "</p>";
+    }
+    html += "<h2>" + escapeHtml(tip.title || "A tip") + "</h2>";
+    html += '<div class="prose"><p>' + escapeHtml(tipBody(tip)) + "</p>" + tipSourceHtml(tip) + "</div>";
+    article.innerHTML = html;
+    return article;
+  }
+
+  function setupTipsArchive() {
+    var root = document.querySelector("[data-tips-archive]");
+    if (!root) return;
+    var controls = root.querySelector(".tips-controls");
+    var search = root.querySelector("#tip-search");
+    var topicWrap = root.querySelector(".tips-topic-buttons");
+    var status = root.querySelector("[data-tips-status]");
+    var featuredSection = root.querySelector("[data-featured-section]");
+    var featuredList = root.querySelector("[data-featured-list]");
+    var list = root.querySelector("[data-tips-list]");
+    var empty = root.querySelector("[data-tips-empty]");
+    var form = root.querySelector(".tips-search");
+    var allTips = [];
+    var activeTopic = "";
+
+    function compareNewest(a, b) {
+      return String(b.date || "").localeCompare(String(a.date || ""));
+    }
+
+    function uniqueTopics(items) {
+      var seen = {};
+      var out = [];
+      items.forEach(function (tip) {
+        if (tip.topic && !seen[tip.topic]) {
+          seen[tip.topic] = true;
+          out.push(tip.topic);
+        }
+      });
+      return out;
+    }
+
+    function buildTopicButtons(topics) {
+      if (!topicWrap) return;
+      topicWrap.innerHTML = "";
+      var names = [""].concat(topics);
+      names.forEach(function (name) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "tips-topic-btn";
+        btn.setAttribute("data-topic", name);
+        btn.setAttribute("aria-pressed", name === activeTopic ? "true" : "false");
+        btn.textContent = name || "All topics";
+        btn.addEventListener("click", function () {
+          activeTopic = name;
+          Array.prototype.forEach.call(topicWrap.querySelectorAll(".tips-topic-btn"), function (other) {
+            other.setAttribute("aria-pressed", other.getAttribute("data-topic") === activeTopic ? "true" : "false");
+          });
+          applyFilters();
+        });
+        topicWrap.appendChild(btn);
+      });
+    }
+
+    function applyFilters() {
+      var query = search ? search.value : "";
+      var matches = allTips.filter(function (tip) {
+        return tipMatches(tip, query, activeTopic);
+      });
+      var featured = matches.filter(function (tip) {
+        return tip.featured === true;
+      });
+
+      if (featuredList) {
+        featuredList.innerHTML = "";
+        featured.forEach(function (tip) {
+          featuredList.appendChild(renderTipCard(tip, true));
+        });
+      }
+      if (featuredSection) {
+        featuredSection.hidden = featured.length === 0;
+      }
+      if (list) {
+        list.innerHTML = "";
+        matches.forEach(function (tip) {
+          list.appendChild(renderTipCard(tip, false));
+        });
+      }
+      if (empty) {
+        empty.hidden = matches.length > 0;
+      }
+      if (status) {
+        if (!matches.length) {
+          status.textContent = "";
+        } else if (matches.length === 1) {
+          status.textContent = "Showing 1 tip.";
+        } else {
+          status.textContent = "Showing " + matches.length + " tips.";
+        }
+      }
+    }
+
+    function ready(items) {
+      allTips = items.slice().sort(compareNewest);
+      buildTopicButtons(uniqueTopics(allTips));
+      if (controls) controls.hidden = false;
+      if (search) {
+        search.addEventListener("input", applyFilters);
+        search.addEventListener("search", applyFilters);
+      }
+      if (form) {
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          applyFilters();
+        });
+      }
+      applyFilters();
+    }
+
+    fetch("tips.json", { cache: "no-store" })
+      .then(function (res) {
+        if (!res.ok) throw new Error("missing tips");
+        return res.json();
+      })
+      .then(function (items) {
+        if (!items || !items.length) throw new Error("empty");
+        ready(items);
+      })
+      .catch(function () {
+        // Keep the tips already written in the page, and still offer search.
+        var fallback = [];
+        root.querySelectorAll("[data-tips-list] .tip-entry").forEach(function (el) {
+          fallback.push({
+            id: el.getAttribute("data-tip-id") || "",
+            date: "",
+            title: (el.querySelector("h2") && el.querySelector("h2").textContent) || "",
+            text: (el.querySelector(".prose") && el.querySelector(".prose").textContent) || "",
+            topic: el.getAttribute("data-topic") || "",
+            featured: el.getAttribute("data-featured") === "true"
+          });
+        });
+        if (fallback.length) ready(fallback);
+        else if (controls) controls.hidden = false;
+      });
+  }
+
+  setupTipsArchive();
   setupButtondown();
   setupTally();
   setupAnswers();
