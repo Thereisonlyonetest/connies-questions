@@ -1,0 +1,23 @@
+[
+  {
+    "date": "2026-11-27",
+    "question": "What does “Not Delivered” mean in iPhone Messages?",
+    "answer": "Your iPhone tried to send the message and could not finish the job. The red exclamation mark and the words “Not Delivered” are a warning, not a punishment. The message is still on your phone; it has not been confirmed as received. If the bubble is blue, the phone was trying to send an iMessage, which needs Wi-Fi or cellular data. Green bubbles are regular text messages and usually travel over your cellular signal. Start with the easy fixes: check your signal or try the other connection (Wi-Fi or cellular), tap the red exclamation mark and choose Try Again, or choose Send as Text Message (the bubble may turn green and your carrier may charge for it). You can also turn iMessage off and on in Settings → Apps → Messages, confirm your number is selected under Send & Receive, or restart the phone. If messages to other people go through, the trouble may be on the other end. Before you share a screenshot, cover names, numbers, and private wording.",
+    "link": "answers/imessage-not-delivered.html",
+    "topic": "Phones and apps"
+  },
+  {
+    "date": "2026-11-20",
+    "question": "How can I tell if a text message is a scam?",
+    "answer": "A scam text is written to make you hurry. It may look like a delivery company, a bank, a government office, or even a family member, and it usually wants you to click a link, call a number in the message, or send money or a code before you have time to think. Warning signs include an unexpected message that threatens a frozen account, a missed package, or a prize that expires today; a request for a password, a one-time phone code, or payment by gift card, wire, or cryptocurrency; and a sender name that looks official but does not quite match. Do not click the link, download an attachment, or reply. Do not call the number in the text. If you are worried it might be real, look up the company yourself using a number or website you already trust. If it claims to be family, contact that person another way you already use. You can forward scam texts to 7726 (SPAM) on most U.S. plans and report them at reportfraud.ftc.gov.",
+    "link": "answers/spot-scam-text.html",
+    "topic": "Staying safe"
+  },
+  {
+    "date": "2026-11-18",
+    "question": "How do I check the oil in my car?",
+    "answer": "You do not need to be handy to check your oil. It is a short look, and it is different from changing the oil — a shop is a perfectly good choice for that. Park on level ground and turn the engine off. If you just drove, wait about five minutes so the oil can settle. Follow your owner’s manual if it says something different. Open the hood, pull the brightly colored dipstick, wipe it clean, slide it all the way back in, and pull it out again. The oil should sit between the low and full marks. A little below the full mark is normal. If it is below the low mark, add a small amount of the oil type listed in the manual, then check again. Darker oil is common and not, by itself, a reason to panic. Do not crawl under a car held up only by a jack. If the oil warning light is on, you see a puddle, or you hear a new knocking sound, do not keep driving — call for help or have the car towed.",
+    "link": "answers/check-car-oil.html",
+    "topic": "The car"
+  }
+]

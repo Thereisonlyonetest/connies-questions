@@ -1,0 +1,29 @@
+[
+  {
+    "date": "2026-11-27",
+    "title": "Give your question one job at a time.",
+    "tip": "If you ask an AI assistant to do several different things in one long request, it may skip or muddle some of them. Start with one clear job. When that answer looks right, ask the next thing. A short, specific question is enough. You do not need special wording.",
+    "source": "",
+    "label": "Starter example"
+  },
+  {
+    "date": "2026-11-26",
+    "title": "Did you know you can share a photo for help?",
+    "tip": "You do not have to add a picture. A question in your own words is enough. If a phone or computer is showing an error, though, a photo or screenshot can make the answer clearer. Hide private information first: cover names, phone numbers, email addresses, account numbers, passwords, and any personal messages with a sticky note, a piece of paper, or your finger. Then take a new photo or screenshot. On an iPhone with Face ID, press the side button and the volume-up button at the same time, then release. On an iPhone with a Home button, press the Home button and the side (or top) button at the same time, then release. On many Android phones, press the power button and the volume-down button at the same time; some phones also offer a swipe gesture or a voice command. On a Windows computer, press Windows + Shift + S and select the area, or press PrtScn (Print Screen). On a Mac, press Shift-Command-4 and select the area, or Shift-Command-3 for the whole screen.",
+    "source": "https://support.apple.com/102646",
+    "source_label": "Apple’s guide to Mac screenshots",
+    "also": [
+      { "url": "https://support.apple.com/118069", "label": "Apple’s guide to iPhone screenshots" },
+      { "url": "https://support.google.com/android/answer/9079646", "label": "Google’s guide to Android screenshots" },
+      { "url": "https://support.microsoft.com/windows/open-snipping-tool-and-take-a-screenshot-a35ac20b-1b2a-b38a-ba64-411b9d6581fc", "label": "Microsoft’s guide to the Snipping Tool" }
+    ],
+    "label": "Starter example"
+  },
+  {
+    "date": "2026-11-25",
+    "title": "AI can be wrong. Double-check important things.",
+    "tip": "An AI assistant can sound sure even when it is mistaken, and it may be out of date. For anything that involves money, health, legal matters, or an account, check the answer against a source you already trust, or ask a person who knows the subject. You can even ask the assistant “What might be wrong with this answer?” That is a useful habit, but it is not a substitute for checking.",
+    "source": "",
+    "label": "Starter example"
+  }
+]
