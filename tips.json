@@ -61,5 +61,15 @@
     "source": "https://conniesquestions.com/smart-home/easy-cheap-smart-home-starter.html",
     "source_label": "Connie’s Questions, easy smart home starter guide",
     "featured": false
+  },
+  {
+    "id": "use-ai-on-purpose",
+    "date": "2026-12-03",
+    "title": "Use AI on purpose, not just out of habit.",
+    "text": "Before you open an AI assistant, take a moment to decide what you want help with, like drafting a note or explaining a letter. A new Anthropic study found that how people used AI mattered more than how much they used it. People who used it with a clear purpose tended to report feeling better, though the researchers say the links were small and early. Then do the thinking parts yourself, and use AI as a helper, not a replacement.",
+    "topic": "Everyday Help",
+    "source": "https://x.com/AnthropicAI/status/2128191064435802542",
+    "source_label": "Anthropic on X, December 2, 2026",
+    "featured": false
   }
 ]
