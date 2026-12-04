@@ -71,5 +71,21 @@
     "source": "https://x.com/AnthropicAI/status/2128191064435802542",
     "source_label": "Anthropic on X, December 2, 2026",
     "featured": false
+  },
+  {
+    "id": "claude-on-apple-watch",
+    "date": "2026-12-04",
+    "title": "Have an Apple Watch? You can now talk to Claude from your wrist.",
+    "text": "Claude, the AI assistant from Anthropic, now works on Apple Watch, on free and paid plans. Update the Claude app on your iPhone, then open Claude on your watch with your phone nearby and ask a simple question out loud, like what to make for dinner. Keep private details like account numbers out of it, and double-check anything important. If you do not have an Apple Watch, this one is fine to skip.",
+    "topic": "Tech Help",
+    "source": "https://x.com/claudeai/status/2128507514912407674",
+    "source_label": "Claude on X, December 3, 2026",
+    "also": [
+      {
+        "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+        "label": "Claude Help Center: Use Claude for Apple Watch"
+      }
+    ],
+    "featured": false
   }
 ]
