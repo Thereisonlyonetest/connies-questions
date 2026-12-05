@@ -87,5 +87,15 @@
       }
     ],
     "featured": false
+  },
+  {
+    "id": "keep-updates-on-for-new-security",
+    "date": "2026-12-05",
+    "title": "Worried by headlines about AI and online security? Keep your updates turned on.",
+    "text": "You may see news that powerful new computers and AI could one day weaken the locks that protect things like online banking. This week, Apple, Google, Microsoft, Amazon, OpenAI, Anthropic, and others said they support moving the internet to newer, stronger security standards. Most of that work reaches you quietly through ordinary software updates, so there is nothing to buy and no need to panic. Just keep automatic updates turned on for your phone, computer, and web browser.",
+    "topic": "Tech Help",
+    "source": "https://x.com/OpenAI/status/2128337212819357795",
+    "source_label": "OpenAI on X, joint statement on post-quantum cryptography, December 2, 2026",
+    "featured": false
   }
 ]
