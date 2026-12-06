@@ -97,5 +97,21 @@
     "source": "https://x.com/OpenAI/status/2128337212819357795",
     "source_label": "OpenAI on X, joint statement on post-quantum cryptography, December 2, 2026",
     "featured": false
+  },
+  {
+    "id": "ai-money-helper-go-slowly",
+    "date": "2026-12-06",
+    "title": "Thinking about letting AI look at your bank accounts? Go slowly.",
+    "text": "Claude, the AI assistant from Anthropic, now has a Personal Finance feature for paid users in the U.S. that can read your bank and card accounts and answer questions like where your money went last month. It can only look, not move money, and it never asks for your bank password; you sign in to your bank through a service called Plaid. If you try it, link just one account first, ask one simple question, and double-check anything important against your bank's own app, because AI can make mistakes. If you do not pay for Claude, or this feels like too much, it is perfectly fine to skip.",
+    "topic": "Everyday Help",
+    "source": "https://x.com/claudeai/status/2128554320027066723",
+    "source_label": "Claude on X, December 3, 2026",
+    "also": [
+      {
+        "url": "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude",
+        "label": "Claude Help Center: Use Personal Finance in Claude"
+      }
+    ],
+    "featured": false
   }
 ]
