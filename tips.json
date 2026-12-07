@@ -113,5 +113,15 @@
       }
     ],
     "featured": false
+  },
+  {
+    "id": "ask-ai-for-suggestions-not-a-rewrite",
+    "date": "2026-12-07",
+    "title": "Asking AI to help with a letter? Ask for suggestions, not a rewrite.",
+    "text": "AI helpers like Copilot in Microsoft Word, ChatGPT, Claude, and Gemini can look over something you wrote, like a note to a landlord or a holiday card. Try asking: “Point out anything unclear or misspelled, but do not rewrite it.” Then make the changes you agree with yourself, so it still sounds like you. Leave out private details like account numbers, and read it over once more before you send it.",
+    "topic": "Everyday Help",
+    "source": "https://x.com/MSFTCopilot/status/2128912310735360467",
+    "source_label": "Microsoft Copilot on X, December 4, 2026",
+    "featured": false
   }
 ]
