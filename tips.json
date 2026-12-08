@@ -123,5 +123,15 @@
     "source": "https://x.com/MSFTCopilot/status/2128912310735360467",
     "source_label": "Microsoft Copilot on X, December 4, 2026",
     "featured": false
+  },
+  {
+    "id": "hang-up-and-call-back",
+    "date": "2026-12-08",
+    "title": "An urgent call from family asking for money? Hang up and call them back.",
+    "text": "The FTC warns that some scammers now use AI tools to copy a loved one’s voice, or even fake a video call, then say they are in trouble and need money right away. They often ask you to keep it a secret and to pay by gift card, wire transfer, payment app, or cryptocurrency. If you get a call like that, slow down, hang up, and call your family member back at a number you already have. A familiar voice on its own is not proof.",
+    "topic": "Everyday Help",
+    "source": "https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams",
+    "source_label": "FTC consumer alert, November 18, 2026",
+    "featured": true
   }
 ]
