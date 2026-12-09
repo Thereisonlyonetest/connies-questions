@@ -133,5 +133,21 @@
     "source": "https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams",
     "source_label": "FTC consumer alert, November 18, 2026",
     "featured": true
+  },
+  {
+    "id": "gemini-fix-one-spot-in-a-photo",
+    "date": "2026-12-09",
+    "title": "Want to tidy up a photo? Gemini’s new free editor can fix just one spot.",
+    "text": "Google’s Gemini app is rolling out a new picture editor, free for users 18 and older, with some daily limits. You can pick one small thing in a photo, like a stray trash can or a bright red sign, and ask it to erase or recolor just that part while the rest stays the same. Keep your original photo, because AI can change details you did not ask for. If you share the edited picture, it is kind to mention it was touched up with AI.",
+    "topic": "Cool Ideas",
+    "source": "https://x.com/GeminiApp/status/2130358851186958754",
+    "source_label": "Gemini on X, December 8, 2026",
+    "also": [
+      {
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+        "label": "Google blog: Nano Banana 3 in the Gemini app"
+      }
+    ],
+    "featured": false
   }
 ]
