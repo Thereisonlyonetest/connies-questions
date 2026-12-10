@@ -149,5 +149,21 @@
       }
     ],
     "featured": false
+  },
+  {
+    "id": "claude-explore-see-what-people-made",
+    "date": "2026-12-10",
+    "title": "Curious what people actually make with AI? Peek at Claude’s Explore page.",
+    "text": "Anthropic, the company behind the AI assistant Claude, has a new page called Explore with a small collection of things people made with Claude, picked by Anthropic. On a computer, you can browse it at claude.ai/explore without signing in or paying. It is a low-pressure way to see what AI can really do before deciding if it is for you. Other people made these, so do not type private information into them.",
+    "topic": "Cool Ideas",
+    "source": "https://x.com/claudeai/status/2130738235211129256",
+    "source_label": "Claude on X, December 9, 2026",
+    "also": [
+      {
+        "url": "https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts",
+        "label": "Claude Help Center: Use Explore to find and make your own artifacts"
+      }
+    ],
+    "featured": false
   }
 ]
