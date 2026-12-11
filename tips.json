@@ -165,5 +165,25 @@
       }
     ],
     "featured": false
+  },
+  {
+    "id": "search-live-shows-steps-on-screen",
+    "date": "2026-12-11",
+    "title": "Rather talk than type? Google’s Search Live can now show steps on your screen.",
+    "text": "If typing a search feels fiddly, you can ask out loud instead. In the Google app on an Android phone or iPhone, tap Live below the search bar and say your question, like how to put together a gingerbread house. Google says Search Live can now show key details on the screen while you talk, such as step-by-step instructions or a short list of nearby shops, plus links if you want to read more. It may take a little while to reach every phone, and AI answers can be wrong, so double-check anything important.",
+    "topic": "Tech Help",
+    "source": "https://x.com/Google/status/2131134938934124764",
+    "source_label": "Google on X, December 10, 2026",
+    "also": [
+      {
+        "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+        "label": "Google blog: Search Live adds visual responses to voice conversations"
+      },
+      {
+        "url": "https://support.google.com/websearch/answer/16329036?hl=en",
+        "label": "Google Search Help: Have a real-time conversation with Live in Search"
+      }
+    ],
+    "featured": false
   }
 ]
