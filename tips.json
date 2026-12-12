@@ -185,5 +185,21 @@
       }
     ],
     "featured": false
+  },
+  {
+    "id": "how-much-water-and-power-ai-uses",
+    "date": "2026-12-12",
+    "title": "Wondering how much water and power AI uses? OpenAI shared its own numbers.",
+    "text": "Some people worry that every AI question uses a lot of water and electricity. OpenAI, the company behind ChatGPT, published its own study this week. It says a typical ChatGPT question uses about as much electricity as a TV running for 15 seconds, while big, long jobs use a good deal more. This is the company’s own estimate and other studies measure things differently, so treat it as one helpful piece of the picture, not the final word.",
+    "topic": "Everyday Help",
+    "source": "https://x.com/OpenAI/status/2130769873542205743",
+    "source_label": "OpenAI on X, December 9, 2026",
+    "also": [
+      {
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "label": "OpenAI: How much water and electricity does AI use?"
+      }
+    ],
+    "featured": false
   }
 ]
