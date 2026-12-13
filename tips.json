@@ -201,5 +201,15 @@
       }
     ],
     "featured": false
+  },
+  {
+    "id": "ai-can-help-compare-before-you-buy",
+    "date": "2026-12-13",
+    "title": "Shopping for something bigger? AI can help you compare, but check the store's price yourself.",
+    "text": "Before a bigger purchase, you can ask an AI assistant like Grok, ChatGPT, or Claude to compare a few options and explain the differences in plain words. Elon Musk suggested this on X this week. We would put it more gently: it can help you think it through, but prices and stock change fast and AI can get them wrong. Always check the price on the store’s own website before you buy, and never type your card number into a chat.",
+    "topic": "Everyday Help",
+    "source": "https://x.com/elonmusk/status/2131804590106431526",
+    "source_label": "Elon Musk on X, December 12, 2026",
+    "featured": false
   }
 ]
