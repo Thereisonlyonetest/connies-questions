@@ -16,19 +16,19 @@
     "text": "You do not have to add a picture. A question in your own words is enough. If a phone or computer is showing an error, though, a photo or screenshot can make the answer clearer. Hide private information first: cover names, phone numbers, email addresses, account numbers, passwords, and any personal messages with a sticky note, a piece of paper, or your finger. Then take a new photo or screenshot. On an iPhone with Face ID, press the side button and the volume-up button at the same time, then release. On an iPhone with a Home button, press the Home button and the side (or top) button at the same time, then release. On many Android phones, press the power button and the volume-down button at the same time; some phones also offer a swipe gesture or a voice command. On a Windows computer, press Windows + Shift + S and select the area, or press PrtScn (Print Screen). On a Mac, press Shift-Command-4 and select the area, or Shift-Command-3 for the whole screen.",
     "topic": "Getting Started",
     "source": "https://support.apple.com/102646",
-    "source_label": "Apple’s guide to Mac screenshots",
+    "source_label": "Apple\u2019s guide to Mac screenshots",
     "also": [
       {
         "url": "https://support.apple.com/118069",
-        "label": "Apple’s guide to iPhone screenshots"
+        "label": "Apple\u2019s guide to iPhone screenshots"
       },
       {
         "url": "https://support.google.com/android/answer/9079646",
-        "label": "Google’s guide to Android screenshots"
+        "label": "Google\u2019s guide to Android screenshots"
       },
       {
         "url": "https://support.microsoft.com/windows/open-snipping-tool-and-take-a-screenshot-a35ac20b-1b2a-b38a-ba64-411b9d6581fc",
-        "label": "Microsoft’s guide to the Snipping Tool"
+        "label": "Microsoft\u2019s guide to the Snipping Tool"
       }
     ],
     "featured": true
@@ -37,7 +37,7 @@
     "id": "double-check-important-things",
     "date": "2026-11-25",
     "title": "AI can be wrong. Double-check important things.",
-    "text": "An AI assistant can sound sure even when it is mistaken, and it may be out of date. For anything that involves money, health, legal matters, or an account, check the answer against a source you already trust, or ask a person who knows the subject. You can even ask the assistant “What might be wrong with this answer?” That is a useful habit, but it is not a substitute for checking.",
+    "text": "An AI assistant can sound sure even when it is mistaken, and it may be out of date. For anything that involves money, health, legal matters, or an account, check the answer against a source you already trust, or ask a person who knows the subject. You can even ask the assistant \u201cWhat might be wrong with this answer?\u201d That is a useful habit, but it is not a substitute for checking.",
     "topic": "Getting Started",
     "source": "",
     "featured": true
@@ -46,10 +46,10 @@
     "id": "sponsored-search-results-are-ads",
     "date": "2026-11-28",
     "title": "Sponsored search results are ads.",
-    "text": "When you search for tickets, a store, or a company, the first results are sometimes paid ads. They can look official and still take you to a third-party seller. Type the company’s own web address yourself, or use a bookmark, instead of tapping the first result. Boston Ballet’s ticket-scam page, for example, says to be wary of Sponsored Results and to go to bostonballet.org.",
+    "text": "When you search for tickets, a store, or a company, the first results are sometimes paid ads. They can look official and still take you to a third-party seller. Type the company\u2019s own web address yourself, or use a bookmark, instead of tapping the first result. Boston Ballet\u2019s ticket-scam page, for example, says to be wary of Sponsored Results and to go to bostonballet.org.",
     "topic": "Everyday Help",
     "source": "https://www.bostonballet.org/home/tickets-performances/frequently-asked-questions-ticket-brokers/",
-    "source_label": "Boston Ballet, “Buy Official Boston Ballet Tickets & Avoid Ticket Scams”",
+    "source_label": "Boston Ballet, \u201cBuy Official Boston Ballet Tickets & Avoid Ticket Scams\u201d",
     "featured": false
   },
   {
@@ -59,7 +59,7 @@
     "text": "Some smart plugs, switches, and bulbs work with Alexa or Google Assistant but not with Apple Home. If you want to use Siri or the Apple Home app, look for the words Apple HomeKit or Apple Home on the listing and on the box before you buy. Meross, for example, sells more than one version of some products.",
     "topic": "Smart Home",
     "source": "https://conniesquestions.com/smart-home/easy-cheap-smart-home-starter.html",
-    "source_label": "Connie’s Questions, easy smart home starter guide",
+    "source_label": "Connie\u2019s Questions, easy smart home starter guide",
     "featured": false
   },
   {
@@ -118,7 +118,7 @@
     "id": "ask-ai-for-suggestions-not-a-rewrite",
     "date": "2026-12-07",
     "title": "Asking AI to help with a letter? Ask for suggestions, not a rewrite.",
-    "text": "AI helpers like Copilot in Microsoft Word, ChatGPT, Claude, and Gemini can look over something you wrote, like a note to a landlord or a holiday card. Try asking: “Point out anything unclear or misspelled, but do not rewrite it.” Then make the changes you agree with yourself, so it still sounds like you. Leave out private details like account numbers, and read it over once more before you send it.",
+    "text": "AI helpers like Copilot in Microsoft Word, ChatGPT, Claude, and Gemini can look over something you wrote, like a note to a landlord or a holiday card. Try asking: \u201cPoint out anything unclear or misspelled, but do not rewrite it.\u201d Then make the changes you agree with yourself, so it still sounds like you. Leave out private details like account numbers, and read it over once more before you send it.",
     "topic": "Everyday Help",
     "source": "https://x.com/MSFTCopilot/status/2128912310735360467",
     "source_label": "Microsoft Copilot on X, December 4, 2026",
@@ -128,7 +128,7 @@
     "id": "hang-up-and-call-back",
     "date": "2026-12-08",
     "title": "An urgent call from family asking for money? Hang up and call them back.",
-    "text": "The FTC warns that some scammers now use AI tools to copy a loved one’s voice, or even fake a video call, then say they are in trouble and need money right away. They often ask you to keep it a secret and to pay by gift card, wire transfer, payment app, or cryptocurrency. If you get a call like that, slow down, hang up, and call your family member back at a number you already have. A familiar voice on its own is not proof.",
+    "text": "The FTC warns that some scammers now use AI tools to copy a loved one\u2019s voice, or even fake a video call, then say they are in trouble and need money right away. They often ask you to keep it a secret and to pay by gift card, wire transfer, payment app, or cryptocurrency. If you get a call like that, slow down, hang up, and call your family member back at a number you already have. A familiar voice on its own is not proof.",
     "topic": "Everyday Help",
     "source": "https://consumer.ftc.gov/consumer-alerts/2026/11/grandpa-i-need-your-help-how-spot-and-avoid-grandkid-scams",
     "source_label": "FTC consumer alert, November 18, 2026",
@@ -137,8 +137,8 @@
   {
     "id": "gemini-fix-one-spot-in-a-photo",
     "date": "2026-12-09",
-    "title": "Want to tidy up a photo? Gemini’s new free editor can fix just one spot.",
-    "text": "Google’s Gemini app is rolling out a new picture editor, free for users 18 and older, with some daily limits. You can pick one small thing in a photo, like a stray trash can or a bright red sign, and ask it to erase or recolor just that part while the rest stays the same. Keep your original photo, because AI can change details you did not ask for. If you share the edited picture, it is kind to mention it was touched up with AI.",
+    "title": "Want to tidy up a photo? Gemini\u2019s new free editor can fix just one spot.",
+    "text": "Google\u2019s Gemini app is rolling out a new picture editor, free for users 18 and older, with some daily limits. You can pick one small thing in a photo, like a stray trash can or a bright red sign, and ask it to erase or recolor just that part while the rest stays the same. Keep your original photo, because AI can change details you did not ask for. If you share the edited picture, it is kind to mention it was touched up with AI.",
     "topic": "Cool Ideas",
     "source": "https://x.com/GeminiApp/status/2130358851186958754",
     "source_label": "Gemini on X, December 8, 2026",
@@ -153,7 +153,7 @@
   {
     "id": "claude-explore-see-what-people-made",
     "date": "2026-12-10",
-    "title": "Curious what people actually make with AI? Peek at Claude’s Explore page.",
+    "title": "Curious what people actually make with AI? Peek at Claude\u2019s Explore page.",
     "text": "Anthropic, the company behind the AI assistant Claude, has a new page called Explore with a small collection of things people made with Claude, picked by Anthropic. On a computer, you can browse it at claude.ai/explore without signing in or paying. It is a low-pressure way to see what AI can really do before deciding if it is for you. Other people made these, so do not type private information into them.",
     "topic": "Cool Ideas",
     "source": "https://x.com/claudeai/status/2130738235211129256",
@@ -169,7 +169,7 @@
   {
     "id": "search-live-shows-steps-on-screen",
     "date": "2026-12-11",
-    "title": "Rather talk than type? Google’s Search Live can now show steps on your screen.",
+    "title": "Rather talk than type? Google\u2019s Search Live can now show steps on your screen.",
     "text": "If typing a search feels fiddly, you can ask out loud instead. In the Google app on an Android phone or iPhone, tap Live below the search bar and say your question, like how to put together a gingerbread house. Google says Search Live can now show key details on the screen while you talk, such as step-by-step instructions or a short list of nearby shops, plus links if you want to read more. It may take a little while to reach every phone, and AI answers can be wrong, so double-check anything important.",
     "topic": "Tech Help",
     "source": "https://x.com/Google/status/2131134938934124764",
@@ -190,7 +190,7 @@
     "id": "how-much-water-and-power-ai-uses",
     "date": "2026-12-12",
     "title": "Wondering how much water and power AI uses? OpenAI shared its own numbers.",
-    "text": "Some people worry that every AI question uses a lot of water and electricity. OpenAI, the company behind ChatGPT, published its own study this week. It says a typical ChatGPT question uses about as much electricity as a TV running for 15 seconds, while big, long jobs use a good deal more. This is the company’s own estimate and other studies measure things differently, so treat it as one helpful piece of the picture, not the final word.",
+    "text": "Some people worry that every AI question uses a lot of water and electricity. OpenAI, the company behind ChatGPT, published its own study this week. It says a typical ChatGPT question uses about as much electricity as a TV running for 15 seconds, while big, long jobs use a good deal more. This is the company\u2019s own estimate and other studies measure things differently, so treat it as one helpful piece of the picture, not the final word.",
     "topic": "Everyday Help",
     "source": "https://x.com/OpenAI/status/2130769873542205743",
     "source_label": "OpenAI on X, December 9, 2026",
@@ -206,10 +206,20 @@
     "id": "ai-can-help-compare-before-you-buy",
     "date": "2026-12-13",
     "title": "Shopping for something bigger? AI can help you compare, but check the store's price yourself.",
-    "text": "Before a bigger purchase, you can ask an AI assistant like Grok, ChatGPT, or Claude to compare a few options and explain the differences in plain words. Elon Musk suggested this on X this week. We would put it more gently: it can help you think it through, but prices and stock change fast and AI can get them wrong. Always check the price on the store’s own website before you buy, and never type your card number into a chat.",
+    "text": "Before a bigger purchase, you can ask an AI assistant like Grok, ChatGPT, or Claude to compare a few options and explain the differences in plain words. Elon Musk suggested this on X this week. We would put it more gently: it can help you think it through, but prices and stock change fast and AI can get them wrong. Always check the price on the store\u2019s own website before you buy, and never type your card number into a chat.",
     "topic": "Everyday Help",
     "source": "https://x.com/elonmusk/status/2131804590106431526",
     "source_label": "Elon Musk on X, December 12, 2026",
+    "featured": false
+  },
+  {
+    "id": "ai-helpers-that-read-email-start-small",
+    "date": "2026-12-14",
+    "title": "Hearing about AI helpers that read your email on their own? Start small.",
+    "text": "Some AI assistants can now check your email and calendar and start tasks without being asked. Anthropic made one called Claude Duet available to paying Claude users this week. If you try one, connect only one account at first, look over what it did before anything gets sent, and know how to turn it off. You do not need one of these to use AI well.",
+    "topic": "Everyday Help",
+    "source": "https://x.com/claudeai/status/2131090969177334183",
+    "source_label": "Claude on X, December 10, 2026",
     "featured": false
   }
 ]
